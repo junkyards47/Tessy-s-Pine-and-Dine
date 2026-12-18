@@ -181,7 +181,7 @@ function submitWhatsAppOrder(paymentMethod) {
 
     saveCart([]); // Clear cart after placing order
     renderCartPage();
-    window.open(`https://wa.me/2349167894939?text=${encodeURIComponent(msg)}`, "_blank");
+    window.open(`https://wa.me/2348167257581?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
 // Paystack Online Payment + WhatsApp Receipt
