@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastries & Small Chops | Aunty Tessy Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-banner">🔥 HOT & FRESH DAILY IN NEW KARU | WHATSAPP ORDERS & ENQUIRIES: 09167894939</div>
+
+    <header>
+        <a href="index.html" class="brand-box">
+            <div class="brand-icon">🍴</div>
+            <div class="brand-text">
+                <h1>AUNTY TESSY KITCHEN</h1>
+                <p>📍 New Karu, Nigeria • 09167894939</p>
+            </div>
+        </a>
+        <nav>
+            <a href="index.html" class="nav-link">Home & Menu</a>
+            <a href="swallow.html" class="nav-link">Swallow</a>
+            <a href="rice-light.html" class="nav-link">Rice & Light Food</a>
+            <a href="pastries.html" class="nav-link active">Pastries</a>
+            <a href="https://wa.me/2349167894939" target="_blank" class="btn-wa-nav">💬 WhatsApp Us</a>
+            <a href="cart.html" class="btn-cart-nav">🛒 Cart <span class="cart-badge" id="nav-cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h2>🥐 Oven-Fresh Pastries & Small Chops</h2>
+        <p>Meat Pies, Chicken Pies, Sausage Rolls, Doughnuts, Puff-Puff & Small Chops Platters.</p>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search Meat Pie, Doughnut, Puff-Puff..." onkeyup="displayFoodGrid('Pastries')">
+            <button onclick="displayFoodGrid('Pastries')">Search</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="menu-grid" id="menu-grid"></div>
+    </main>
+
+    <a href="https://wa.me/2349167894939" target="_blank" class="floating-wa">💬 Chat on WhatsApp (09167894939)</a>
+
+    <footer>
+        <p style="color:#F5A623; font-weight:bold;">AUNTY TESSY KITCHEN • New Karu • 09167894939</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>displayFoodGrid("Pastries");</script>
+</body>
+</html>

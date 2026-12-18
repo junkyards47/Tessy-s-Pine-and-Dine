@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart & Checkout | Aunty Tessy Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+    <div class="top-banner">🔥 HOT & FRESH DAILY IN NEW KARU | WHATSAPP ORDERS & ENQUIRIES: 09167894939</div>
+
+    <header>
+        <a href="index.html" class="brand-box">
+            <div class="brand-icon">🍴</div>
+            <div class="brand-text">
+                <h1>AUNTY TESSY KITCHEN</h1>
+                <p>📍 New Karu, Nigeria • 09167894939</p>
+            </div>
+        </a>
+        <nav>
+            <a href="index.html" class="nav-link">Home & Menu</a>
+            <a href="swallow.html" class="nav-link">Swallow</a>
+            <a href="rice-light.html" class="nav-link">Rice & Light Food</a>
+            <a href="pastries.html" class="nav-link">Pastries</a>
+            <a href="https://wa.me/2349167894939" target="_blank" class="btn-wa-nav">💬 WhatsApp Us</a>
+            <a href="cart.html" class="btn-cart-nav">🛒 Cart <span class="cart-badge" id="nav-cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h2>🛒 Your Order Cart & Checkout</h2>
+        <p>Review your selected meals and pay online or send your order directly to WhatsApp.</p>
+    </section>
+
+    <main class="container cart-layout">
+        <div class="cart-box">
+            <h3 class="section-title">Selected Items</h3>
+            <div id="cart-list"></div>
+            <div style="text-align:right; font-size:1.4rem; font-weight:bold; margin-top:20px; color:#B71C1C;">
+                Grand Total: ₦<span id="cart-grand-total">0</span>
+            </div>
+        </div>
+
+        <div class="checkout-box">
+            <h3 class="section-title">Delivery Information</h3>
+            <input type="text" id="cust-name" placeholder="Your Full Name *" required>
+            <input type="tel" id="cust-phone" placeholder="Your Phone Number *" required>
+            <input type="email" id="cust-email" placeholder="Your Email (for online payment receipt)">
+            <textarea id="cust-address" rows="3" placeholder="Delivery Address in New Karu *" required></textarea>
+
+            <button class="btn-paystack" onclick="payWithPaystack()">💳 Pay Online Now (Card / Transfer)</button>
+            <button class="btn-wa-checkout" onclick="submitWhatsAppOrder('Pay on Delivery / Bank Transfer')">📲 Place Order & Notify on WhatsApp</button>
+        </div>
+    </main>
+
+    <footer>
+        <p style="color:#F5A623; font-weight:bold;">AUNTY TESSY KITCHEN • New Karu • 09167894939</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>renderCartPage();</script>
+</body>
+</html>
